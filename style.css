@@ -1017,11 +1017,15 @@ nav {
     }
 
     .hero {
-      padding: 100px 1.5rem 50px; background-position: left center;
+      padding: 80px 1rem 50px; background-position: left center;
+    }
+
+    .hero-content {
+      padding: 1.5rem;
     }
 
     h1 {
-      font-size: 36px;
+      font-size: 32px;
     }
 
     .hero-sub {
